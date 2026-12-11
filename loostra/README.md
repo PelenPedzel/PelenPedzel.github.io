@@ -16,12 +16,12 @@ cd loostra
 npm install
 npm test
 npx wrangler d1 create lds777-loostra
-npx wrangler d1 execute lds777-loostra --remote --file= schema.sql
+npx wrangler d1 execute lds777-loostra --remote --file=loostra/schema.sql
 npx wrangler secret put LOOSTRA_API_KEY
 npx wrangler secret put LOOSTRA_WEBHOOK_SECRET
 npx wrangler deploy
 ```
-Correct the D1 command to use `--file=schema.sql` after copying schema.sql to the project root, or run it with the path supported by your Wrangler version. D1 schema file currently lives alongside Worker sources.
+Run the command from the repository root; the schema file is located at loostra/schema.sql.
 
 ## Routes
 - GET /api/loostra/health — Partner API credential check (/partner/me)
