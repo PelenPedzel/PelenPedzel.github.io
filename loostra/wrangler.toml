@@ -1,0 +1,11 @@
+name = "lds777-loostra"
+main = "worker.js"
+compatibility_date = "2026-12-11"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lds777-loostra"
+database_id = "REPLACE_WITH_CREATED_D1_DATABASE_ID"
+
+[vars]
+ADMIN_EMAIL = "REPLACE_WITH_ADMIN_EMAIL"
