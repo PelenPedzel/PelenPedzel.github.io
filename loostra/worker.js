@@ -21,6 +21,19 @@ function admin(request, env) {
 }
 function safeExternalId(id) { return String(id).slice(0,100); }
 function asArray(data) { if(Array.isArray(data)) return data; for(const k of ["products","items","results"]) if(Array.isArray(data?.[k])) return data[k]; return []; }
+// Strip partner-only pricing/rates before catalog data can be returned to the public storefront.
+function publicCatalogValue(value) {
+  if(Array.isArray(value)) return value.map(publicCatalogValue);
+  if(value && typeof value==="object") {
+    const out={};
+    for(const [k,v] of Object.entries(value)) {
+      if(/^(cost|price|prices|shippingRates|shippingRate|margin|wholesale)$/i.test(k)) continue;
+      out[k]=publicCatalogValue(v);
+    }
+    return out;
+  }
+  return value;
+}
 async function catalog(env, url) {
   const limit=Math.min(100,Math.max(1,Number(url.searchParams.get("limit")||100)));
   const language=url.searchParams.get("language")||"en", country=url.searchParams.get("country")||"PL", currency=url.searchParams.get("currency")||"PLN";
@@ -83,7 +96,7 @@ async function route(request,env) {
   if(request.method==="OPTIONS") return new Response(null,{status:204,headers:cors});
   if(path==="/api/loostra/webhook" && request.method==="POST") return handleWebhook(request,env);
   if(path==="/api/loostra/health" && request.method==="GET") return json(await loostra(env,"/partner/me"));
-  if(path==="/api/loostra/catalog" && request.method==="GET") return json({data:await catalog(env,url),errors:null,message:"Catalog loaded"});
+  if(path==="/api/loostra/catalog" && request.method==="GET") return json({data:publicCatalogValue(await catalog(env,url)),errors:null,message:"Catalog loaded"});
   if(path==="/api/loostra/products" && request.method==="GET") {
     const id=required(url.searchParams.get("id"),"product id");
     return json(await loostra(env,`/partner/products/${encodeURIComponent(id)}`));
