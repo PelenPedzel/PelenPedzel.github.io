@@ -2,10 +2,14 @@ name = "lds777-loostra"
 main = "worker.js"
 compatibility_date = "2026-12-11"
 
-[[d1_databases]]
-binding = "DB"
-database_name = "lds777-loostra"
-database_id = "REPLACE_WITH_CREATED_D1_DATABASE_ID"
+# Catalog-test deployment: the public catalog and health endpoints only need
+# the LOOSTRA_API_KEY secret. D1 is required later for order requests and
+# webhooks; uncomment the binding below once the database exists, its real
+# database_id is filled in, and schema.sql has been applied.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "lds777-loostra"
+# database_id = "REPLACE_WITH_CREATED_D1_DATABASE_ID"
 
 [vars]
 ADMIN_EMAIL = "REPLACE_WITH_ADMIN_EMAIL"
