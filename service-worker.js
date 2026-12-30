@@ -1,5 +1,5 @@
-const CACHE_NAME = "pelen-pedzel-shell-v7";
-const APP_SHELL = ["./", "./index.html", "./style.css", "./manifest.webmanifest", "./favicon.svg", "./app-icon.svg", "./nowy-rok-2027.svg"];
+const CACHE_NAME = "pelen-pedzel-shell-v8";
+const APP_SHELL = ["./", "./index.html", "./style.css", "./manifest.webmanifest", "./favicon.svg", "./app-icon.svg", "./nowy-rok-2027.svg?v=2"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
   self.skipWaiting();
