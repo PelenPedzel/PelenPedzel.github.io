@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1400" viewBox="0 0 1100 1400">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#090323"/><stop offset=".58" stop-color="#30105a"/><stop offset="1" stop-color="#f36a24"/></linearGradient>
+ <linearGradient id="peak" x2=".8" y2="1"><stop stop-color="#fff0a0"/><stop offset=".35" stop-color="#ff9a22"/><stop offset="1" stop-color="#48205f"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fffbd0"/><stop offset=".22" stop-color="#ffc84b"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1100" height="1400" fill="url(#sky)"/>
+<g fill="#fff5c8" opacity=".8"><circle cx="90" cy="90" r="3"/><circle cx="220" cy="180" r="2"/><circle cx="460" cy="90" r="3"/><circle cx="740" cy="190" r="2"/><circle cx="980" cy="280" r="3"/><circle cx="180" cy="510" r="2"/><circle cx="900" cy="620" r="2"/><circle cx="630" cy="420" r="2"/></g>
+<circle cx="890" cy="185" r="140" fill="#ffb62e" opacity=".22" filter="url(#blur)"/><circle cx="890" cy="185" r="93" fill="#ffe5a0"/>
+<path d="M0 780 L170 590 280 690 430 470 550 670 700 450 810 650 950 480 1100 690V1400H0Z" fill="#171039"/>
+<path d="M250 1120 L520 520 630 690 860 280 1100 1130Z" fill="url(#peak)" stroke="#ffb23b" stroke-width="8"/>
+<path d="M520 520 L630 690 860 280 760 550 690 510 630 760Z" fill="#fff0a2" opacity=".48"/>
+<path d="M0 1190 Q300 1000 500 1180T1100 1100V1400H0Z" fill="#0c0927" opacity=".7"/>
+<g fill="#ffca4c"><circle cx="800" cy="770" r="11"/><circle cx="710" cy="900" r="8"/><circle cx="910" cy="600" r="9"/><circle cx="560" cy="1060" r="7"/><circle cx="990" cy="1000" r="10"/></g>
+<text x="70" y="130" font-family="Arial,sans-serif" font-size="76" font-weight="900" fill="#fff3dc">HAPPY</text>
+<text x="55" y="255" font-family="Arial,sans-serif" font-size="120" font-weight="900" fill="#fff3dc">NEW</text>
+<text x="60" y="390" font-family="Arial,sans-serif" font-size="142" font-weight="900" fill="#ff8b20">YEAR</text>
+<circle cx="865" cy="175" r="180" fill="url(#glow)" opacity=".8"/>
+<text x="865" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="118" font-weight="900" fill="#fff1a0" stroke="#ff7a16" stroke-width="4">2027</text>
+<text x="70" y="510" font-family="Arial,sans-serif" font-size="50" font-weight="bold" fill="#fff1dc">Wszystkiego dobrego</text>
+<text x="70" y="570" font-family="Arial,sans-serif" font-size="50" font-weight="bold" fill="#ffc34c">w Nowym Roku!</text>
+<text x="70" y="660" font-family="Arial,sans-serif" font-size="29" fill="#fff4e8">Życzę Wam, żeby nadchodzący rok</text>
+<text x="70" y="705" font-family="Arial,sans-serif" font-size="29" fill="#fff4e8">był lepszy niż poprzedni.</text>
+<text x="70" y="765" font-family="Arial,sans-serif" font-size="25" fill="#fff4e8">Więcej spokoju, zdrowia, odwagi</text>
+<text x="70" y="805" font-family="Arial,sans-serif" font-size="25" fill="#fff4e8">do realizowania marzeń i ludzi,</text>
+<text x="70" y="845" font-family="Arial,sans-serif" font-size="25" fill="#fff4e8">przy których można być sobą.</text>
+<text x="70" y="925" font-family="Arial,sans-serif" font-size="26" fill="#ffcb52">Niech każdy dzień przynosi</text>
+<text x="70" y="965" font-family="Arial,sans-serif" font-size="26" fill="#ffcb52">powód do uśmiechu i krok naprzód.</text>
+<text x="70" y="1200" font-family="Arial,sans-serif" font-size="58" font-style="italic" font-weight="bold" fill="#fff1dc">Only progress.</text>
+<text x="70" y="1270" font-family="Arial,sans-serif" font-size="72" font-style="italic" font-weight="bold" fill="#ff9225">Forward.</text>
+<text x="70" y="1350" font-family="Arial,sans-serif" font-size="36" fill="#fff1dc">— Pełen Pędzel</text>
+</svg>
